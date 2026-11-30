@@ -8,7 +8,7 @@
     "description": "A full-stack application designed to modernize and automate core hospital administrative functions. By leveraging AI-powered document analysis and a conversational agent, this system addresses key inefficiencies in patient records management and appointment scheduling.",
     "skills": [
       "Frontend Development: Next.js, React, React Hook Form, TanStack/React-Table, Shadcn/ui",
-      "AI/ML Engineering: LangChain, Hugging Face, Pinecone (Vector Database), Model Context Protocol (MCP)",
+      "AI/ML Engineering: LangChain, LangGraph, LangSmith, Hugging Face, Pinecone (Vector Database), Model Context Protocol (MCP)",
       "Backend & APIs: Express, Node, Appwrite APIs",
       "Validation & Security: Zod, TypeScript, Appwrite Auth",
       "Styling: Tailwind CSS, CSS"
