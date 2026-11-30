@@ -14,16 +14,15 @@
       "Styling: Tailwind CSS, CSS"
     ],
     "features": [
-      "Full-Stack Development: Developed a full-stack healthcare application using Next.js and TypeScript to streamline the analysis and summarization of medical documents.",
-      "AI Engineering: Engineered an AI-powered data processing pipeline by integrating LangChain and Hugging Face for deep text analysis and conversational appointment booking.",
-      "MCP Integration: Deployed Model Context Protocol (MCP) servers to bridge the LLM to database and document layers, replacing ad-hoc prompt assembly with a standardized, auditable context-injection interface.",
-      "RAG & Semantic Search: Implemented a semantic search engine with Pinecone vector database to enable fast, intelligent retrieval of patient records.",
-      "Voice & Multimodal AI: Added bi-directional voice interaction with Speech-to-Text and Text-to-Speech pipelines in Next.js, enabling hands-free document search with synthesized spoken results.",
-      "Observability & State Management: Instrumented the agent with LangSmith for tracing and observability, and utilized Redis to persist multi-turn conversation state across stateless serverless instances.",
-      "Async Infrastructure / Background Job Queues: Offloaded document embedding and parsing from Next.js API routes onto Trigger.dev background queues, eliminating request-timeout failures during bulk ingestion.",
-      "UI/UX Design: Built a modern, responsive user interface with Tailwind CSS and Shadcn/ui, ensuring a seamless and accessible experience.",
-      "Data Integrity: Enforced data integrity and security by managing complex form state and validation using React Hook Form and Zod.",
-      "Performance Optimization: Optimized data visualization for large datasets using TanStack/React-Table, improving usability and workflow efficiency."
+      "Full-Stack Architecture: Developed a full-stack healthcare platform with Next.js and TypeScript to streamline medical document analysis, summarization, and clinical workflows.",
+      "Agentic AI & Workflows: Built a conversational scheduling and clinical assistant using LangChain, LangGraph, and Hugging Face for intent handling, multi-turn dialogue, and structured workflows.",
+      "Voice & Telephony Agents: Implemented real-time voice interaction using LiveKit across WebRTC and PSTN alongside Speech-to-Text and Text-to-Speech pipelines for hands-free and phone-based scheduling and search.",
+      "RAG & Semantic Search: Built semantic retrieval with Pinecone vector search to enable fast, relevant querying across patient records and documents.",
+      "MCP Integration: Deployed Model Context Protocol (MCP) servers to bridge LLMs with database and document layers through a standardized, auditable context-injection interface.",
+      "Observability & State Persistence: Instrumented agents with LangSmith for execution tracing and used Redis to persist multi-turn conversation state across stateless serverless instances.",
+      "Async Job Queues: Offloaded document parsing and embedding from Next.js API routes onto Trigger.dev background queues to prevent timeouts during bulk ingestion.",
+      "Form Validation & Type Safety: Enforced runtime validation and data integrity across complex workflows using React Hook Form, Zod, and TypeScript.",
+      "UI & Data Tables: Built a responsive interface with Tailwind CSS and Shadcn/ui, using TanStack/React-Table to handle large datasets smoothly."
     ]
   },
   {
