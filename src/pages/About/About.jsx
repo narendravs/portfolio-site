@@ -72,6 +72,7 @@ const About = () => {
                       <span>🤖</span>
                       <div>
                         <strong>Agentic AI, MCP & RAG Orchestration</strong>
+
                         <ul
                           style={{
                             margin: "6px 0 0 0",
@@ -80,6 +81,48 @@ const About = () => {
                           }}
                         >
                           <li>
+                            <b>Monolith to Autonomous Systems:</b> Gradually
+                            decoupling core business workflows so agents can
+                            reason, route, and execute safely alongside existing
+                            services.
+                          </li>
+                          <li>
+                            <b>Graph Orchestration & Controlled State:</b> Using{" "}
+                            <b>LangGraph</b> nodes, sub-graphs, and structured
+                            payloads so context stays bounded, predictable, and
+                            debuggable.
+                          </li>
+                          <li>
+                            <b>MCP & Multi-Protocol Tooling:</b> Standardizing{" "}
+                            <b>Model Context Protocol (MCP)</b> server-client
+                            handshakes and handling{" "}
+                            <b>JSON, XML, HTTP requests</b>, and LLM tool-call
+                            decisions cleanly.
+                          </li>
+                          <li>
+                            <b>RAG + Multi-Layer Memory:</b> Grounding responses
+                            across SQL, NoSQL (like <b>MongoDB</b>), and vector
+                            stores while persisting memory across sessions and
+                            optimizing latency and cost.
+                          </li>
+                          <li>
+                            <b>Voice, Multimodal & Cloud SaaS:</b> Connecting
+                            real-time voice (such as <b>LiveKit</b>),
+                            audio/vision/text models, and stateless/serverless
+                            cloud infrastructure (
+                            <b>
+                              Docker, Kubernetes, Terraform, AWS Bedrock,
+                              Snowflake, Databricks
+                            </b>
+                            ) into scalable SaaS products.
+                          </li>
+                          <li>
+                            <b>Model Depth (Ongoing R&D):</b> Expanding deeper
+                            into <b>PyTorch, TensorFlow, LoRA / QLoRA</b>, and
+                            base model training for specialized domain
+                            workloads.
+                          </li>
+                          {/* <li>
                             Design and deploy autonomous AI agents and
                             structured multi-agent graphs using{" "}
                             <b>LangGraph, LangChain</b>, and{" "}
@@ -99,7 +142,7 @@ const About = () => {
                             pipelines that safely connect LLMs to proprietary
                             company data with strict state bounds and
                             deterministic error recovery.
-                          </li>
+                          </li> */}
                         </ul>
                       </div>
                     </div>
