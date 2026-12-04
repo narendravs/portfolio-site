@@ -102,7 +102,7 @@ const Resume = () => {
                       </p>
                       <p className="mb-2">
                         <span className="fw-bold">
-                          Modern Full-Stack Leadership (4+ Yrs): {""}
+                          Modern Full-Stack Leadership : {""}
                         </span>
                         Deep expertise in building{" "}
                         <b>scalable, production-grade applications</b> within
