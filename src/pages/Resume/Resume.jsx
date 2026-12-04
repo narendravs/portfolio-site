@@ -57,8 +57,8 @@ const Resume = () => {
                     Throughout my career, I have successfully evolved from a
                     foundational 8-year background in{" "}
                     <b>core enterprise Java/Spring Boot systems</b> to mastering
-                    the <b>modern MERN/Next.js ecosystem</b> with 10+ years and
-                    most recently engineering in {""}
+                    the <b>modern MERN/Next.js ecosystem systems</b> and most
+                    recently engineering in {""}
                     <b>autonomous AI agents (LangGraph/NodeJs)</b>. I don’t just
                     write code. I focus on <b>"Product-First" engineering</b>
                     —ensuring that complex AI logic, sub-second performance, and
@@ -75,19 +75,30 @@ const Resume = () => {
                     <div>
                       <p className="mb-2">
                         <span className="fw-bold">
-                          Agentic AI, MCP & LLM Orchestration: {""}
+                          Agentic AI, MCP & Autonomous Systems:{" "}
                         </span>
-                        Expert in engineering <b>autonomous AI workflows</b> and{" "}
-                        <b>RAG pipelines</b> using <b>LangGraph, LangChain</b>.
-                        Proven track record in implementing{" "}
-                        <b>vector-search systems</b> using <b>Pinecone</b> and{" "}
-                        <b>Hugging Face embeddings</b> for complex document and
-                        database querying. Integrated{" "}
-                        <b>Model Context Protocol (MCP)</b> servers to enable
-                        standardized, secure tool execution and dynamic
-                        retrieval across vector stores (Pinecone, Hugging Face
-                        embeddings), enterprise documentation, and relational
-                        databases.
+                        Expert in converting monolithic workflows and APIs into{" "}
+                        <b>autonomous AI systems</b>—including{" "}
+                        <b>multi-conversation scheduling</b> and conversational
+                        agents—using <b>LangGraph and LangChain</b>. Proven
+                        track record implementing{" "}
+                        <b>Model Context Protocol (MCP)</b> servers (Streamable
+                        HTTP, SSE) for standardized, deterministic tool
+                        execution across{" "}
+                        <b>REST, XML, JSON, and internal databases</b>.
+                        Experienced in building{" "}
+                        <b>multilingual hybrid RAG pipelines</b> across{" "}
+                        <b>documents and databases</b> using <b>Pinecone</b> and{" "}
+                        <b>
+                          Hugging Face Inference APIs, embeddings, and model
+                          integrations
+                        </b>{" "}
+                        for cross-language querying and grounded responses,
+                        alongside <b>Redis cache</b> for{" "}
+                        <b>multi-layer session memory</b> and{" "}
+                        <b>real-time bi-directional voice agents (STT/TTS)</b>{" "}
+                        powered by <b>LiveKit (WebRTC)</b> and{" "}
+                        <b>Twilio (PSTN)</b>.
                       </p>
                       <p className="mb-2">
                         <span className="fw-bold">
