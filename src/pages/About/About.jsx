@@ -72,7 +72,19 @@ const About = () => {
                       <span>🤖</span>
                       <div>
                         <strong>Agentic AI, MCP & RAG Orchestration</strong>
-
+                        <p style={{ margin: "6px 0 8px 0" }}>
+                          Most AI projects stall between a working prototype and
+                          a reliable production system. At{" "}
+                          <b>NTechStack AI Labs</b>, our focus is turning
+                          complex software and existing APIs into autonomous
+                          systems that hold up under real workloads.
+                        </p>
+                        <p style={{ margin: "0 0 6px 0" }}>
+                          Whether we are modernizing a legacy monolith or
+                          building an agentic workflow from scratch, the work
+                          comes down to system engineering rather than prompt
+                          tweaks alone:
+                        </p>
                         <ul
                           style={{
                             margin: "6px 0 0 0",
