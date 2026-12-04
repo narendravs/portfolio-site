@@ -18,37 +18,45 @@ const Serivces = () => {
               {/* 1. Agentic AI & LLM Orchestration */}
               <p className="mb-4">
                 <span className="fw-bold">
-                  1. Agentic AI, MCP & LLM Orchestration: {""}
+                  1. Agentic AI, MCP & Autonomous Systems:{" "}
                 </span>
-                Architecting next-generation
-                <b> autonomous agents</b> and conversational interfaces using{" "}
-                <b>LangGraph and LangChain</b>. I specialize in moving beyond
-                simple chatbots to building AI that can execute
-                <b> multi-step business logic</b>. Designing
-                <b> Retrieval-Augmented Generation (RAG)</b> pipelines with{" "}
-                <b>Pinecone</b> and
-                <b> Hugging Face</b> embeddings. I enable LLMs to securely query
-                your internal databases and documents with{" "}
-                <b>high precision and low latency.</b>
+                Transforming legacy applications and fragmented APIs into{" "}
+                <b>autonomous, production-grade workflows</b> using{" "}
+                <b>LangGraph and LangChain</b>. I design stateful graphs,
+                sub-graphs, and human-in-the-loop guardrails so agents execute{" "}
+                <b>multi-step business logic</b> predictably.
                 <br />
                 <span className="fw-bold d-inline-block mt-2">
-                  Enterprise RAG & Data Pipelines:
+                  MCP & Multi-Protocol Tooling:
                 </span>{" "}
-                I design end-to-end {""}
-                <b>Retrieval-Augmented Generation (RAG)</b> systems, including
-                automated <b>document-to-vector embedding pipelines</b>. Using{" "}
-                <b>Pinecone and Hugging Face</b>, I transform unstructured data
-                and relational databases into high-performance{" "}
-                <b>vector stores</b>. This ensures LLMs can securely query your
-                internal knowledge base with{" "}
+                Implementing <b>Model Context Protocol (MCP)</b> servers
+                (Streamable HTTP, SSE, and local transports) to standardize
+                server-client handshakes and enable secure, deterministic tool
+                execution across{" "}
+                <b>REST, XML, JSON, and internal service APIs</b>.
+                <br />
+                <span className="fw-bold d-inline-block mt-2">
+                  Hybrid RAG & Multi-Layer Memory:
+                </span>{" "}
+                Building end-to-end retrieval pipelines that unify relational
+                databases (<b>PostgreSQL</b>), NoSQL (<b>MongoDB</b>), and
+                vector stores (<b>Pinecone, Hugging Face</b> embeddings).
+                Combined with multi-layer session memory and token optimization,
+                LLMs query proprietary data with{" "}
+                <b>high semantic precision and sub-second latency</b>.
+                <br />
+                <span className="fw-bold d-inline-block mt-2">
+                  Voice, Multimodal & Cloud MLOps:
+                </span>{" "}
+                Integrating real-time voice pipelines (<b>LiveKit</b> WebRTC)
+                and multimodal models deployed on stateless/serverless
+                infrastructure (
                 <b>
-                  semantic precision, sub-second latency, and zero
-                  hallucinations. {""}
+                  Docker, Kubernetes, Terraform, AWS Bedrock, Snowflake,
+                  Databricks
                 </b>
-                By implementing <b>Model Context Protocol (MCP)</b> servers, I
-                enable agents to securely discover, execute tools, and query
-                internal databases and document repositories with high precision
-                and low latency.
+                ), backed by ongoing R&D in <b>PyTorch, LoRA/QLoRA</b>, and
+                custom model fine-tuning.
               </p>
 
               {/* 2. Modern Full-Stack Architecture */}
